@@ -1,0 +1,20 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "c7-auth",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-07-19",
+	"observability": {
+		"enabled": true,
+	},
+	"upload_source_maps": true,
+	"compatibility_flags": ["nodejs_compat"],
+	"assets": {
+		"directory": "./static",
+		"binding": "ASSETS",
+	},
+	"preview_urls": true,
+	"workers_dev": false,
+	"secrets": {
+		"required": ["CLIENT_ID", "CLIENT_SECRET"],
+	},
+}
